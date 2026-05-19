@@ -1,0 +1,12 @@
+GUID 440f8f828c434ce5aab60284fea219b9
+Type Medium
+ID 78500
+
+Interactability Note
+Interactability_Hint Read
+Interactability_Text_Lines 6
+
+Asset_Bundle_Version 2
+Bundle_Override_Path /Objects/Medium/Furniture/Note
+
+Has_Clip_Prefab false
